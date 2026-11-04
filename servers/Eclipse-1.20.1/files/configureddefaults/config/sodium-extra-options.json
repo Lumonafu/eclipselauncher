@@ -71,10 +71,10 @@
       "minecraft:landing_honey": false,
       "minecraft:landing_lava": false,
       "minecraft:ash": false,
-      "minecraft:block": false,
+      "minecraft:block": true,
       "minecraft:bubble_pop": false,
       "minecraft:cherry_leaves": false,
-      "minecraft:composter": false,
+      "minecraft:composter": true,
       "minecraft:crimson_spore": false,
       "minecraft:dolphin": false
     }

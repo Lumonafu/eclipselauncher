@@ -1,2 +1,14 @@
 type = user_variables
 
+variable {
+  name = change
+  value = 200
+  reset_on_launch = false
+}
+
+variable {
+  name = changev
+  value = 20
+  reset_on_launch = false
+}
+

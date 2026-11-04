@@ -510,16 +510,6 @@
           }
         },
         {
-          "id": "lumonafu.replaysaver:replaysaver:1.0.0@jar",
-          "name": "ReplaySaver",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1660187,
-            "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/fabricmods/required/replaysaver-1.0.6.jar",
-            "MD5": "4777c7ba3c89f89ba805e3dd3c1a18d2"
-          }
-        },
-        {
           "id": "com.misterpemodder:shulkerboxtooltip:4.0.4+1.20.1@jar",
           "name": "Shulker Box Tooltip",
           "type": "FabricMod",
@@ -624,9 +614,9 @@
           "name": "customizablemenus.txt",
           "type": "File",
           "artifact": {
-            "size": 156,
+            "size": 142,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/customizablemenus.txt",
-            "MD5": "f2c9b573ce844771ff395a4c174debde",
+            "MD5": "6a0353181639aed193f50f6c27dd9a3a",
             "path": "config/fancymenu/customizablemenus.txt"
           }
         },
@@ -642,13 +632,24 @@
           }
         },
         {
+          "id": "options_screen_layout.txt",
+          "name": "options_screen_layout.txt",
+          "type": "File",
+          "artifact": {
+            "size": 31321,
+            "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/customization/options_screen_layout.txt",
+            "MD5": "ea21fd2b6982ab8cbd2d606f77f22523",
+            "path": "config/fancymenu/customization/options_screen_layout.txt"
+          }
+        },
+        {
           "id": "pause_screen_layout.txt",
           "name": "pause_screen_layout.txt",
           "type": "File",
           "artifact": {
-            "size": 21238,
+            "size": 23060,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/customization/pause_screen_layout.txt",
-            "MD5": "2cb7e484dea8b412f25c89ac5590741a",
+            "MD5": "feacb90f0545e86d85ce2c45eded9376",
             "path": "config/fancymenu/customization/pause_screen_layout.txt"
           }
         },
@@ -657,9 +658,9 @@
           "name": "title_screen_layout.txt",
           "type": "File",
           "artifact": {
-            "size": 36343,
+            "size": 37905,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/customization/title_screen_layout.txt",
-            "MD5": "101036d4aba7333fcaca597603fb74c4",
+            "MD5": "fab2098498c252d3e26a051bbc11f46e",
             "path": "config/fancymenu/customization/title_screen_layout.txt"
           }
         },
@@ -679,9 +680,9 @@
           "name": "element_layer_control.lewidget",
           "type": "File",
           "artifact": {
-            "size": 209,
+            "size": 197,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
-            "MD5": "6f6b14a92fb2b0c340222ee1568e6e66",
+            "MD5": "ef92783ee8c844cbada9ef343754661d",
             "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
           }
         },
@@ -690,9 +691,9 @@
           "name": "legacy_checklist.txt",
           "type": "File",
           "artifact": {
-            "size": 44,
+            "size": 42,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/legacy_checklist.txt",
-            "MD5": "3132cbafa7236535a12dec46f02fa155",
+            "MD5": "bc03e01c4f1bf1e24e9b86591baa512b",
             "path": "config/fancymenu/legacy_checklist.txt"
           }
         },
@@ -701,9 +702,9 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 2224,
+            "size": 2130,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/options.txt",
-            "MD5": "5a7b4c46bee818dbeaa39b6bd3cc974a",
+            "MD5": "dcbb00f292b5350e5ee0d2afe928577d",
             "path": "config/fancymenu/options.txt"
           }
         },
@@ -712,9 +713,9 @@
           "name": "dark.json",
           "type": "File",
           "artifact": {
-            "size": 6479,
+            "size": 6218,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/ui_themes/dark.json",
-            "MD5": "2259abe4e94d5697f455226d6bf5a782",
+            "MD5": "df90c4d23315ff6e63e15541b3031197",
             "path": "config/fancymenu/ui_themes/dark.json"
           }
         },
@@ -723,9 +724,9 @@
           "name": "light.json",
           "type": "File",
           "artifact": {
-            "size": 6481,
+            "size": 6220,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/ui_themes/light.json",
-            "MD5": "a3b8b4b33ceda2807ec64b54ae815792",
+            "MD5": "21a51e7a223939c9fae277fcd02cf4fc",
             "path": "config/fancymenu/ui_themes/light.json"
           }
         },
@@ -734,9 +735,9 @@
           "name": "user_variables.db",
           "type": "File",
           "artifact": {
-            "size": 25,
+            "size": 163,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/fancymenu/user_variables.db",
-            "MD5": "00ca169dda6f03aab8da4f5b29f543e7",
+            "MD5": "af0887faf635a1311c01034a65b0d579",
             "path": "config/fancymenu/user_variables.db"
           }
         },
@@ -745,9 +746,9 @@
           "name": "de_de.local",
           "type": "File",
           "artifact": {
-            "size": 385,
+            "size": 369,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/konkrete/locals/de_de.local",
-            "MD5": "6347f88f56a101b6538d7d8aa36a0076",
+            "MD5": "3aac3df2519057d2305f894c37771e30",
             "path": "config/konkrete/locals/de_de.local"
           }
         },
@@ -756,9 +757,9 @@
           "name": "en_us.local",
           "type": "File",
           "artifact": {
-            "size": 445,
+            "size": 426,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/konkrete/locals/en_us.local",
-            "MD5": "426e085dfccede463ad9209cf5246ac7",
+            "MD5": "56c7ccaa193ba73c0d5c50aff28bb807",
             "path": "config/konkrete/locals/en_us.local"
           }
         },
@@ -767,9 +768,9 @@
           "name": "pl_pl.local",
           "type": "File",
           "artifact": {
-            "size": 328,
+            "size": 313,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/konkrete/locals/pl_pl.local",
-            "MD5": "76be4939f194ac91310e3153e74aa6e6",
+            "MD5": "c1f5aa5c2d2ac414f75f0ec3cab3b9c8",
             "path": "config/konkrete/locals/pl_pl.local"
           }
         },
@@ -778,9 +779,9 @@
           "name": "pt_br.local",
           "type": "File",
           "artifact": {
-            "size": 337,
+            "size": 322,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/config/konkrete/locals/pt_br.local",
-            "MD5": "8026c916f2f1f954886ceb1013e206af",
+            "MD5": "2d055da094c115b94f0e4373a2e06ebe",
             "path": "config/konkrete/locals/pt_br.local"
           }
         },
@@ -789,9 +790,9 @@
           "name": "appleskin.json5",
           "type": "File",
           "artifact": {
-            "size": 1351,
+            "size": 1330,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/appleskin.json5",
-            "MD5": "eb7658dfebccbbe91c75c93db70cb05e",
+            "MD5": "e4871e0fa0370d618027669334cca6ab",
             "path": "configureddefaults/config/appleskin.json5"
           }
         },
@@ -811,9 +812,9 @@
           "name": "bettershields.toml",
           "type": "File",
           "artifact": {
-            "size": 87,
+            "size": 83,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/bettershields.toml",
-            "MD5": "a5f2674c8aaeeeb26447f6e569604c19",
+            "MD5": "6caf3cd6b02714ca2c9ace57a72b0935",
             "path": "configureddefaults/config/bettershields.toml"
           }
         },
@@ -833,9 +834,9 @@
           "name": "chat_heads.json5",
           "type": "File",
           "artifact": {
-            "size": 216,
+            "size": 208,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/chat_heads.json5",
-            "MD5": "d35a24d2f98f31c26a97f32985be088f",
+            "MD5": "e0b1a0d324030dd9c527a3dfdf13c36c",
             "path": "configureddefaults/config/chat_heads.json5"
           }
         },
@@ -945,7 +946,7 @@
           "artifact": {
             "size": 290,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/fabric/indigo-renderer.properties",
-            "MD5": "8bc569b4f2510b755ef901ec2f88a3f0",
+            "MD5": "956a2e8aa3bd9769a8b44d5494bd5c21",
             "path": "configureddefaults/config/fabric/indigo-renderer.properties"
           }
         },
@@ -1009,9 +1010,9 @@
           "name": "immediatelyfast.json",
           "type": "File",
           "artifact": {
-            "size": 1080,
+            "size": 1060,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/immediatelyfast.json",
-            "MD5": "41b4d970a8b5e13087305815c636d60f",
+            "MD5": "7b2d05a9b2f2745055edf3c8d1d0b155",
             "path": "configureddefaults/config/immediatelyfast.json"
           }
         },
@@ -1022,7 +1023,7 @@
           "artifact": {
             "size": 115,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/indium-renderer.properties",
-            "MD5": "a33dca38b324c0f812d15f369cb82d20",
+            "MD5": "36c1fed920797e1953aeff2f371401e2",
             "path": "configureddefaults/config/indium-renderer.properties"
           }
         },
@@ -1053,9 +1054,9 @@
           "name": "modernfix-mixins.properties",
           "type": "File",
           "artifact": {
-            "size": 4559,
+            "size": 4475,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/modernfix-mixins.properties",
-            "MD5": "bbec375d6dbee406fbd27fbfcbc2155d",
+            "MD5": "a292d5308cd5f2c89bd19f6eb04750e8",
             "path": "configureddefaults/config/modernfix-mixins.properties"
           }
         },
@@ -1075,9 +1076,9 @@
           "name": "moreculling.toml",
           "type": "File",
           "artifact": {
-            "size": 548,
+            "size": 526,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/moreculling.toml",
-            "MD5": "04feb67eb81dc89a879ad95c8445f4ff",
+            "MD5": "a84328530f78f9424d2d5b8009d24d7e",
             "path": "configureddefaults/config/moreculling.toml"
           }
         },
@@ -1141,9 +1142,9 @@
           "name": "smallpop.json",
           "type": "File",
           "artifact": {
-            "size": 448,
+            "size": 432,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/smallpop.json",
-            "MD5": "1eaaa0c108c8d70de49292a41b6408b4",
+            "MD5": "40889f8e836ca95554ac9afa4e1ddb6a",
             "path": "configureddefaults/config/smallpop.json"
           }
         },
@@ -1152,9 +1153,9 @@
           "name": "sodium-extra-options.json",
           "type": "File",
           "artifact": {
-            "size": 4081,
+            "size": 3952,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/sodium-extra-options.json",
-            "MD5": "92afc54e80d899cc899a811fd2249e55",
+            "MD5": "121961801e4034519add119ffc78ffc1",
             "path": "configureddefaults/config/sodium-extra-options.json"
           }
         },
@@ -1176,7 +1177,7 @@
           "artifact": {
             "size": 427,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/sodium-fingerprint.json",
-            "MD5": "bde070ad8192ba73bf02bc8e79a80a9e",
+            "MD5": "4468a4dc223e58979ba4e3785bad2127",
             "path": "configureddefaults/config/sodium-fingerprint.json"
           }
         },
@@ -1196,9 +1197,9 @@
           "name": "sodium-options.json",
           "type": "File",
           "artifact": {
-            "size": 651,
+            "size": 627,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/config/sodium-options.json",
-            "MD5": "bd300d884e1086606fed54fa2b65dd9e",
+            "MD5": "078e02cc19e5db601527596f9c485fce",
             "path": "configureddefaults/config/sodium-options.json"
           }
         },
@@ -1368,13 +1369,24 @@
           }
         },
         {
+          "id": "customfov.txt",
+          "name": "customfov.txt",
+          "type": "File",
+          "artifact": {
+            "size": 383,
+            "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/customfov.txt",
+            "MD5": "f654759fca2ebb7bbcc830894228efe1",
+            "path": "configureddefaults/customfov.txt"
+          }
+        },
+        {
           "id": "options.txt",
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 5139,
+            "size": 5144,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/configureddefaults/options.txt",
-            "MD5": "d8cbc4fb70ad4315f31c2d74a5881d6d",
+            "MD5": "fabddf833f0c9c2ec837713621ac437e",
             "path": "configureddefaults/options.txt"
           }
         },
@@ -1405,9 +1417,9 @@
           "name": "buddy_leveling.json",
           "type": "File",
           "artifact": {
-            "size": 1700,
+            "size": 1619,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/fancymenu_data/buddy/buddy_leveling.json",
-            "MD5": "fb21dc8b98440fbc1b5b6af143f905df",
+            "MD5": "e04a398b8ea5086f2c2d1287cdf72ffa",
             "path": "fancymenu_data/buddy/buddy_leveling.json"
           }
         },
@@ -1416,9 +1428,9 @@
           "name": "buddy_save.json",
           "type": "File",
           "artifact": {
-            "size": 273,
+            "size": 260,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/fancymenu_data/buddy/buddy_save.json",
-            "MD5": "0a7f8f9c356c5845429a2737a17fffaf",
+            "MD5": "5372c7509b25da861e0015890db0bd2c",
             "path": "fancymenu_data/buddy/buddy_save.json"
           }
         },
@@ -1427,9 +1439,9 @@
           "name": "last_world.fmdata",
           "type": "File",
           "artifact": {
-            "size": 87,
+            "size": 80,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Eclipse-1.20.1/files/fancymenu_data/last_world.fmdata",
-            "MD5": "3910b915cc6a4d6a3ca73b47a6e1eb25",
+            "MD5": "d04e776318ac8eb3f446db2104285e27",
             "path": "fancymenu_data/last_world.fmdata"
           }
         },
