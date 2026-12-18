@@ -1705,6 +1705,26 @@
           }
         },
         {
+          "id": "generated.fabricmod:fabric-api:0.141.7+1.21.11@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2426111,
+            "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Exodia-1.21.11/fabricmods/required/fabric-api-0.141.7-1.21.11.jar",
+            "MD5": "28a1418aa9d92876090de8627236e4f6"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-language-kotlin:1.14.4+kotlin.2.5.0@jar",
+          "name": "Fabric Language Kotlin",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 8344584,
+            "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Exodia-1.21.11/fabricmods/required/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+            "MD5": "0a699de3d7d3314b1d7362c6224a8bc0"
+          }
+        },
+        {
           "id": "generated.fabricmod:ferritecore:8.2.0@jar",
           "name": "FerriteCore",
           "type": "FabricMod",
@@ -1712,6 +1732,16 @@
             "size": 80138,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Exodia-1.21.11/fabricmods/required/ferritecore-8.2.0-fabric.jar",
             "MD5": "3b5c6f5fe571ce945303fc37d5f4c15c"
+          }
+        },
+        {
+          "id": "software.bernie:geckolib:5.4.7@jar",
+          "name": "GeckoLib 5",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 821946,
+            "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Exodia-1.21.11/fabricmods/required/geckolib-fabric-1.21.11-5.4.7.jar",
+            "MD5": "cd0ae2d69e8ac80101086ec100873f4f"
           }
         },
         {
@@ -1772,6 +1802,16 @@
             "size": 1915377,
             "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Exodia-1.21.11/fabricmods/required/sodium-fabric-0.8.15+mc1.21.11.jar",
             "MD5": "2ba033fdedef0e81e9e0eb4851f3859d"
+          }
+        },
+        {
+          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.8.2+1.21.11-fabric@jar",
+          "name": "YetAnotherConfigLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1126948,
+            "url": "https://raw.githubusercontent.com/Lumonafu/eclipselauncher/main/servers/Exodia-1.21.11/fabricmods/required/yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
+            "MD5": "0de1337147953ff71854bfd4ce874629"
           }
         },
         {
